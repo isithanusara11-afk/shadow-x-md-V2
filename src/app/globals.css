@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --shadow-1: #7c3aed;
+  --shadow-2: #22d3ee;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 12% -8%, rgba(124, 58, 237, 0.28), transparent 60%),
+    radial-gradient(900px 500px at 92% 4%, rgba(34, 211, 238, 0.18), transparent 55%),
+    radial-gradient(700px 700px at 60% 100%, rgba(244, 114, 182, 0.14), transparent 60%),
+    #06060f;
+  min-height: 100vh;
+}
+
+.glass {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(14px);
+}
+
+.glass-strong {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(12, 12, 26, 0.72);
+  backdrop-filter: blur(18px);
+}
+
+.glow {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 18px 60px -20px rgba(124, 58, 237, 0.55);
+}
+
+.text-gradient {
+  background: linear-gradient(92deg, #a78bfa, #22d3ee 55%, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+
+@keyframes shadow-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.float-slow { animation: shadow-float 5s ease-in-out infinite; }
+
+@keyframes shadow-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.live-dot { animation: shadow-pulse 1.4s ease-in-out infinite; }
+
+.msg-in {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.msg-out {
+  background: linear-gradient(135deg, #075e54, #128c7e);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
