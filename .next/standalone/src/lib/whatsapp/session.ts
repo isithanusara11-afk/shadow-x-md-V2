@@ -153,20 +153,23 @@ export async function startSession(options?: { pairingPhone?: string }): Promise
       if (connection === "close") {
         const code = (lastDisconnect?.error as { output?: { statusCode?: number } } | undefined)?.output?.statusCode;
         const loggedOut = code === baileys.DisconnectReason.loggedOut;
-        rt.status = loggedOut ? "disconnected" : "connecting";
         rt.sock = undefined;
-        void persist({ status: rt.status });
-        void logEvent({
-          type: "pair",
-          level: loggedOut ? "error" : "warn",
-          title: loggedOut ? "Logged out" : "Connection closed",
-          detail: `status code: ${code ?? "?"}`,
-        });
         if (loggedOut) {
+          rt.status = "disconnected";
+          void persist({ status: "disconnected" });
+          void logEvent({ type: "pair", level: "error", title: "Logged out", detail: `status code: ${code ?? "?"}` });
           void fs.rm(authDir(), { recursive: true, force: true }).catch(() => undefined);
           void db.update(botSessions).set({ creds: null }).where(eq(botSessions.sessionKey, DEFAULT_SESSION_KEY));
-        } else if (rt.reconnects < 4) {
+        } else if (rt.reconnects < 6) {
           rt.reconnects += 1;
+          rt.status = "disconnected"; // allow startSession() to run again
+          void persist({ status: "connecting" });
+          void logEvent({
+            type: "pair",
+            level: "warn",
+            title: "Connection closed (auto-reconnect)",
+            detail: `code: ${code ?? "?"} • attempt ${rt.reconnects}/6`,
+          });
           setTimeout(() => void startSession(), 3000);
         } else {
           rt.status = "error";
