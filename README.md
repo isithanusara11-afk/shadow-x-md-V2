@@ -2,25 +2,17 @@
 
 WhatsApp MD bot + FitGirl repack downloader panel (Next.js + Baileys + Drizzle + Postgres).
 
-## Free hosting (bot-hosting.net / any Node.js panel)
+## Free hosting (bot-hosting.net)
 
-**Start command:**
+**Startup command (set this in Startup tab):**
 ```
-npm install --omit=dev --no-audit --no-fund && npm run start
+node index.js
 ```
 
 **Environment variable:**
 - `DATABASE_URL` = your Postgres connection string (Neon free tier works)
 
-Then open the app URL -> **/pair** -> scan QR with WhatsApp.
-
-> This repo includes a prebuilt `.next` folder so the panel does NOT need to run `next build` (saves RAM).
+> No `npm install` and no build needed — this repo includes a prebuilt Next.js standalone bundle.
 > Database tables are auto-created on boot.
 
-## Local run / rebuild
-```bash
-npm install
-cp .env.example .env
-npm run build
-npm run start
-```
+Then Start the server, open the app URL -> **/pair** -> scan QR with WhatsApp.

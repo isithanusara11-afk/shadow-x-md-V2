@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/pair/page.js")
+R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_1xnybexge6drk.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0j1s64-o7pafy._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_0-amwqbrge23p._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_00k-8bkydp5c6._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0iv0hfy0m8bde._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_0wpq8j32_ibz4._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidden_0symwr9mbf-fh.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0l_sp0xky89qu.js")
+R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_global-error_0q-w892nagajq.js")
+R.c("server/chunks/ssr/_next-internal_server_app_pair_page_actions_0tmx20muu-osq.js")
+R.m(19414)
+module.exports=R.m(19414).exports

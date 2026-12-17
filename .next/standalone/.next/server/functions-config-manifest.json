@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/bot": {},
+    "/api/chat": {},
+    "/api/code": {},
+    "/api/fitgirl": {}
+  }
+}

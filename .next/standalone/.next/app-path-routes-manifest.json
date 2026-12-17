@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/bot/route": "/api/bot",
+  "/api/chat/route": "/api/chat",
+  "/api/code/route": "/api/code",
+  "/api/commands/route": "/api/commands",
+  "/api/events/route": "/api/events",
+  "/api/fitgirl/route": "/api/fitgirl",
+  "/api/friends/route": "/api/friends",
+  "/api/health/route": "/api/health",
+  "/api/settings/route": "/api/settings",
+  "/chat/page": "/chat",
+  "/code/page": "/code",
+  "/commands/page": "/commands",
+  "/fitgirl/page": "/fitgirl",
+  "/friends/page": "/friends",
+  "/logs/page": "/logs",
+  "/page": "/",
+  "/pair/page": "/pair",
+  "/settings/page": "/settings"
+}
