@@ -47,13 +47,7 @@ const globalForWa = globalThis as typeof globalThis & {
 };
 
 function authDir(sessionKey = DEFAULT_SESSION_KEY): string {
-  // Persistent folder so the WhatsApp session survives restarts / renews.
-  // Override with AUTH_DIR=/absolute/path if the host gives you a data volume.
-  return (
-    process.env.AUTH_DIR
-      ? path.join(process.env.AUTH_DIR, sessionKey)
-      : path.join(process.cwd(), "sessions", sessionKey)
-  );
+  return path.join(os.tmpdir(), `shadow-x-md-auth-${sessionKey}`);
 }
 
 function runtime(): Runtime {

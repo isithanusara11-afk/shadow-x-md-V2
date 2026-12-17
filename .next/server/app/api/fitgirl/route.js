@@ -1,0 +1,10 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/fitgirl/route.js")
+R.c("server/chunks/[externals]__0kw8v144t04_l._.js")
+R.c("server/chunks/_11csrlao5k64l._.js")
+R.c("server/chunks/src_1hj5rv_ej32be._.js")
+R.c("server/chunks/[root-of-the-server]__15bjnu5yieigz._.js")
+R.c("server/chunks/[root-of-the-server]__0plwhworpw1w7._.js")
+R.c("server/chunks/[root-of-the-server]__18mrmlko98b0h._.js")
+R.c("server/chunks/_next-internal_server_app_api_fitgirl_route_actions_02q7w6xr718ee.js")
+R.m(52628)
+module.exports=R.m(52628).exports
